@@ -1,0 +1,25 @@
+{
+  "name": "email-notification-service",
+  "version": "1.0.0",
+  "description": "email notification microservice",
+  "license": "ISC",
+  "author": "shivam singh",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "worker": "node src/workers/email.worker.js"
+  },
+  "dependencies": {
+    "bullmq": "^5.66.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "ioredis": "^5.8.2",
+    "nodemailer": "^7.0.12"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
